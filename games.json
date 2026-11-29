@@ -167,6 +167,36 @@
                                      "width":  1280,
                                      "height":  760
                                  }
+                  },
+                  {
+                      "id":  "tech-tycoon",
+                      "developer":  "R3dbutter",
+                      "title":  "Tech Tycoon",
+                      "tagline":  "From a garage to a global tech empire.",
+                      "description":  "Start in a garage and build a tech company. Design products from social apps and games to AI and hardware, hire a team, research new tech, raise money and buy out rivals on the way to going public.\n\nPick one of five scenarios, including Classic, Bootstrapped and Sandbox, and three difficulties from Chill to Brutal. A tutorial walks you through your first product, and you can save your company and come back to it.\n\nControls: play with the mouse. Space pauses, 1 to 3 set the speed, C toggles crunch, and Esc opens the menu.",
+                      "engine":  "HTML5",
+                      "tags":  [ "Tycoon", "Management", "Simulation" ],
+                      "version":  "1.0.0",
+                      "releaseDate":  "2026-11-29",
+                      "changelog":  [
+                                        { "version":  "1.0.0", "date":  "2026-11-29", "notes":  [ "First release." ] }
+                                    ],
+                      "price":  0,
+                      "accent":  "#ff8a2b",
+                      "cover":  "images/tech-tycoon-cover.webp",
+                      "banner":  "images/tech-tycoon-banner.webp",
+                      "titleInArt":  true,
+                      "download":  {
+                                       "url":  "https://github.com/FeroxGames/ferox-games/releases/download/games/tech-tycoon-1.0.0.zip",
+                                       "size":  349040,
+                                       "sha256":  "58399f3fc3296ebdfc860fc54e6af62935851ea017e649184f12a933386d11e4"
+                                   },
+                      "launch":  {
+                                     "type":  "html",
+                                     "entry":  "index.html",
+                                     "width":  1280,
+                                     "height":  760
+                                 }
                   }
               ]
 }

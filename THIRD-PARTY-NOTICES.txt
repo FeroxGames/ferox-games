@@ -1,6 +1,6 @@
 THIRD-PARTY NOTICES
 Ferox Launcher and the games in it, by FeroxGames
-Last updated 26 November 2026
+Last updated 29 November 2026
 
 The Ferox Launcher and its games include the open-source parts below. They are
 used under their own licenses, which are not changed by FeroxGames' own license
@@ -18,7 +18,7 @@ League Spartan (the launcher and the download page)
 Black Ops One (Arena 100)
   Copyright 2022 The PinyonScript Project Authors (https://github.com/SorkinType/Black-Ops)
 
-Chakra Petch (Arena 100)
+Chakra Petch (Arena 100, Tech Tycoon)
   Copyright 2018 The Chakra Petch Project Authors (https://github.com/m4rc1e/Chakra-Petch.git)
 
 Press Start 2P (Rags to Rich)
@@ -41,6 +41,9 @@ Instrument Sans (Lumen Deep)
 
 Unbounded (Lumen Deep)
   Copyright 2022 The Unbounded Project Authors (https://github.com/googlefonts/unbounded)
+
+Sora (Tech Tycoon)
+  Copyright 2019 The Sora Project Authors (https://github.com/sora-xor/sora-font)
 
 
 THREE.JS (Timberline Defense) - MIT License
